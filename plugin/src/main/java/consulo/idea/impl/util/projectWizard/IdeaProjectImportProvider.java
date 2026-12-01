@@ -73,6 +73,11 @@ import java.util.function.Consumer;
  */
 @ExtensionImpl
 public class IdeaProjectImportProvider implements ModuleImportProvider<IdeaImportContext> {
+    @Override
+    public String getId() {
+        return "intellij";
+    }
+
     @Nonnull
     @Override
     public LocalizeValue getName() {
